@@ -12,6 +12,10 @@ public class HelloController {
     public String hello(){
         return "Hello from spring boot application :)";
     }
+    @GetMapping
+    public String hello() {
+        return "Hello from New Test :)";
+    }
 
     @GetMapping("/user")
     public String getUsers(){
